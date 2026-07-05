@@ -1,0 +1,1 @@
+This folder contains execution evidence collected during manual testing of the Automation Exercise e-commerce application. Relevant screenshots are available in the Screenshots folder.
